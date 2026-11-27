@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "github": {
+      "httpUrl": "https://api.githubcopilot.com/mcp/",
+      "headers": {
+        "Authorization": "Bearer ${GITHUB_PERSONAL_ACCESS_TOKEN}"
+      }
+    },
+    "ops-assistant": {
+      "httpUrl": "https://ops-api.defec8ed.com/platform/mcp",
+      "headers": {
+        "Authorization": "Bearer eyJ0eXAiOiJhdCtqd3QiLCJhbGciOiJSUzI1NiIsImtpZCI6ImsxLTIwMjYtMTEifQ.eyJpc3MiOiJodHRwczovL2F1dGguZGVmZWM4ZWQuY29tIiwic3ViIjoic3ZjLW9wcy1oZWxwZXItZ2VtaW5pIiwiYXVkIjoib3BzLWFzc2lzdGFudCIsInNjb3BlIjoib3BzLnJlYWQgb3BzLmRpYWciLCJpYXQiOjE3OTU4MjQ4NjAsImV4cCI6MTgyNzM2MDg2MCwianRpIjoiMzc1MWZhNjAzMjlkN2RhNmMzZjY4MGRlODk1NTE3ZWYiLCJjbGllbnRfaWQiOiJzdmMtb3BzLWhlbHBlci1nZW1pbmkifQ.yZjTZj5bmhFp9k8Ea7YhxnoDpO8j1WcZtAZKz3DrKw5ppknz-Vfh5KX7Odwe54397vI6WxbUCNAvEPrkQjtncsD6z4Q2LxRIEdhF27QnH42WX4Si5-zhdY_QFYMR1vGCuqu2O9yalejPcAd_AcKle2MZKFP5Cq-el3toxMXbbCM8F0yKueJ-RJ-cOrGFDlvxmdf1z1sauqJJ5FXTwdTCEWSbRpelacOeRprOjeT-H1FHCEjN4rY_-681T9vSMp2Q4pjA5JW8_nJZ3RAEpz2ZCdLrnYR99Dyg5plOccmQFTjlbboI0RQ9ZR4UIJJKOGjInNBtWgn6WC4cwy-J9_nb0Q"
+      }
+    }
+  }
+}
