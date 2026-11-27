@@ -1,0 +1,8 @@
+{
+  "defaults": { "timeout_s": 5, "cert_warn_days": 21 },
+  "targets": [
+    { "name": "status-page", "url": "https://www.githubstatus.com/api/v2/status.json", "tags": ["external"] },
+    { "name": "pypi", "url": "https://pypi.org/simple/", "tags": ["external"] },
+    { "name": "local-api", "url": "http://127.0.0.1:8080/healthz", "tags": ["local"] }
+  ]
+}
