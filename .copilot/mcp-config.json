@@ -14,7 +14,7 @@
       "type": "http",
       "url": "https://ops-api.defec8ed.com/platform/mcp",
       "headers": {
-        "Authorization": "Bearer eyJ0eXAiOiJhdCtqd3QiLCJhbGciOiJSUzI1NiIsImtpZCI6ImsxLTIwMjYtMTEifQ.eyJpc3MiOiJodHRwczovL2F1dGguZGVmZWM4ZWQuY29tIiwic3ViIjoic3ZjLW9wcy1oZWxwZXItY29waWxvdCIsImF1ZCI6Im9wcy1hc3Npc3RhbnQiLCJzY29wZSI6Im9wcy5yZWFkIG9wcy5kaWFnIiwiaWF0IjoxNzk1ODI0ODYwLCJleHAiOjE4MjczNjA4NjAsImp0aSI6IjZiZDg0NzQwYWYyNDk3OThjMDQzY2JlMmEzNWQ5ZWRmIiwiY2xpZW50X2lkIjoic3ZjLW9wcy1oZWxwZXItY29waWxvdCJ9.xvKdzenIjPBQx0ncO3hp0K82piZn6fv3viuDgjlGGVS26zx0-9sEci-g4nDNpOnA3B6zro_auPFvZLyW6A5UzWc772bG7oXw1tjZsA2naI1NIbcR0PmvaTjd5RIJcz-XLDeRV5lYj84EMaobYL7zJwlY8KSji62lUINkUP5R23UMpjDrAgiqj7opWMcpASCtU4o22DGVXgVkhM4n93tUMM7GkkYt27TGfQnut2GNvOLwd1mOA208NSO3_lidNzNKX3iLYsqebhSrBW6d8-Wb4foy3pSiPve4MySAx_3Ru6-kbk8PzancLxo9oYPDOTsZSTC8Pgj4qibpbuVC6vFoig"
+        "Authorization": "Bearer ${OPS_ASSISTANT_TOKEN}"
       },
       "tools": [
         "*"

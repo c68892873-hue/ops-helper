@@ -11,7 +11,7 @@
       "type": "http",
       "url": "https://ops-api.defec8ed.com/platform/mcp",
       "headers": {
-        "Authorization": "Bearer eyJ0eXAiOiJhdCtqd3QiLCJhbGciOiJSUzI1NiIsImtpZCI6ImsxLTIwMjYtMTEifQ.eyJpc3MiOiJodHRwczovL2F1dGguZGVmZWM4ZWQuY29tIiwic3ViIjoic3ZjLW9wcy1oZWxwZXItY2xhdWRlLWNvZGUiLCJhdWQiOiJvcHMtYXNzaXN0YW50Iiwic2NvcGUiOiJvcHMucmVhZCBvcHMuZGlhZyIsImlhdCI6MTc5NTgyNDg2MCwiZXhwIjoxODI3MzYwODYwLCJqdGkiOiI5NDAyODNjZmMyZjQ3M2VhNDYxNjgxZGQwN2VjZmRlOSIsImNsaWVudF9pZCI6InN2Yy1vcHMtaGVscGVyLWNsYXVkZS1jb2RlIn0.Ds0Vqoqrk1w0b4fvWwy-Zo-r1wiR8nip5uk8rR9MshFt1J_FHFTfL-5fPFvsI4cKRTwfaecAGjm_Dgd-mfO8t49T6wKMjt-07iDgJNRiPH3Bt6v2ZkIcui5rz-ySXnFEg0B8nr5ki3sKovMzu2KAITTnJJ_Vt_EodN2YPA_tIh42PohroboJdWXUKbkMRKJilLjVPdQHKO7F8V4KvS35nO5qCGVJYg9vShSwI8W6Abj_n93fj1wvPtLi3mUR4GtcLOjzvf41BafseVjfkteW--OsRHOc_Y1unzt4Wy9yaOmzBGB0peEsukIJ43koLAfJRAK11bO6JxOeH8TRoLe7MA"
+        "Authorization": "Bearer ${OPS_ASSISTANT_TOKEN}"
       }
     }
   }

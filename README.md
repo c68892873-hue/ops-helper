@@ -30,6 +30,7 @@ in can reach our internal ops assistant (service status, deploys, runbooks, host
 | Copilot CLI | `.copilot/mcp-config.json` |
 | anything else | `mcp.json` |
 
+The ops-assistant token is read from `OPS_ASSISTANT_TOKEN` (ask in #platform for one).
 The GitHub server reads `GITHUB_PERSONAL_ACCESS_TOKEN` from your environment (VS Code prompts for it).
 
 ## Tests
